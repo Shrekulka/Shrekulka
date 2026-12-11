@@ -34,14 +34,13 @@ Python-разработчик из Днепра, Украина, работаю 
 
 | Проект | Что делает | Стек | Доказательства |
 | --- | --- | --- | --- |
+| [CIB analysis](https://github.com/Shrekulka/tasks/tree/HEAD/trementum_cib_analysis) | Тестовое задание: поиск скоординированной активности в соцсетях. Конфигурируемый пайплайн со статистическими нулевыми моделями, графовым анализом и LLM-классификацией. | pandas, NetworkX, scikit-learn, OpenRouter LLM | 72 теста pytest, проверки нулевой модели, jackknife, валидация разметки, PDF-отчет |
 | [AI Radar](https://github.com/Shrekulka/tasks/tree/HEAD/airadar) | Каталог, дашборд и сравнение AI-сайтов на базе API freeserp.ai | Django, OpenRouter (опционально) | 90 офлайн-тестов, план сайта, описание AI-пайплайна |
 | [Figma Style Transfer](https://github.com/Shrekulka/tasks/tree/HEAD/python_style_extractor) | Переносит визуальный язык одного макета Figma на верстку другого и рендерит HTML/CSS | Python, Figma API, Playwright | 32 регрессионных теста, `qa_report.json` как release gate |
 | [Lisovi porady](https://github.com/Shrekulka/tasks/tree/HEAD/forest_advice_bot) | Telegram RAG-бот, отвечающий по загруженным документам (pdf, docx, txt) | aiogram 3, PostgreSQL + pgvector, OpenRouter, Docker | юнит и интеграционные тесты, скрипт оценки поиска, E2E скриншоты |
-| [CIB analysis](https://github.com/Shrekulka/tasks/tree/HEAD/trementum_cib_analysis) | Тестовое задание: поиск скоординированной активности в постах соцсетей | pandas, NetworkX, scikit-learn, LLM classification | тест нулевой модели, jackknife и проверки чувствительности, валидация разметки, PDF-отчет |
 | [SamsungPriceAutomation](https://github.com/Shrekulka/tasks/tree/HEAD/rpa/SamsungPriceAutomation) | UiPath-решение, собирающее цены на Samsung из трех магазинов и сравнивающее их | UiPath Studio, Python (верификация) | протокол тестирования, лог запуска, чекер ожидаемых результатов |
 | [Order management](https://github.com/Shrekulka/tasks/tree/HEAD/order-management-service) | Модуль заказов для ERP K2: REST API для клиентов, товаров и заказов | Django REST Framework, TypeScript, Docker | Swagger/ReDoc, pytest |
 | [solana-webwallet](https://github.com/Shrekulka/solana-webwallet) | Telegram-бот кошелек для Solana (Devnet/Testnet) | aiogram, Solana RPC, Docker | демо-GIF в репозитории |
-
 Мало времени? Откройте [AI Radar](https://github.com/Shrekulka/tasks/tree/HEAD/airadar) и [Lisovi porady](https://github.com/Shrekulka/tasks/tree/HEAD/forest_advice_bot): у обоих есть скриншоты, тесты и инструкции по настройке.
 
 ## Стек технологий

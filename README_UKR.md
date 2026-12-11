@@ -30,18 +30,17 @@ Python-розробник з Дніпра, Україна, працюю відд
 | Junior full-stack | [task_manager](https://github.com/Shrekulka/tasks/tree/HEAD/task_manager) (Django + HTMX) | [order-management-service](https://github.com/Shrekulka/tasks/tree/HEAD/order-management-service) (TypeScript-форма) |
 | C / C++ та системне програмування | [Проєкти на C](https://github.com/Shrekulka/educationalProjects/tree/HEAD/c): модулі ядра, сокети, зворотний проксі | [Проєкти на C++](https://github.com/Shrekulka/educationalProjects/tree/HEAD/c%2B%2B) |
 
-## Вибрані проєкти
+## Ключові проєкти
 
 | Проєкт | Що робить | Стек | Докази |
 | --- | --- | --- | --- |
+| [CIB analysis](https://github.com/Shrekulka/tasks/tree/HEAD/trementum_cib_analysis) | Тестове завдання: пошук скоординованої активності в соцмережах. Конфігурований пайплайн зі статистичними нульовими моделями, графовим аналізом та LLM-класифікацією. | pandas, NetworkX, scikit-learn, OpenRouter LLM | 72 тести pytest, перевірки нульової моделі, jackknife, валідація розмітки, PDF-звіт |
 | [AI Radar](https://github.com/Shrekulka/tasks/tree/HEAD/airadar) | Каталог, дашборд та порівняння AI-сайтів на базі API freeserp.ai | Django, OpenRouter (опціонально) | 90 офлайн-тестів, план сайту, опис AI-пайплайну |
 | [Figma Style Transfer](https://github.com/Shrekulka/tasks/tree/HEAD/python_style_extractor) | Переносить візуальну мову одного макета Figma на верстку іншого та рендерить HTML/CSS | Python, Figma API, Playwright | 32 регресійні тести, `qa_report.json` як release gate |
 | [Lisovi porady](https://github.com/Shrekulka/tasks/tree/HEAD/forest_advice_bot) | Telegram RAG-бот, що відповідає за завантаженими документами (pdf, docx, txt) | aiogram 3, PostgreSQL + pgvector, OpenRouter, Docker | юніт та інтеграційні тести, скрипт оцінки пошуку, E2E скріншоти |
-| [CIB analysis](https://github.com/Shrekulka/tasks/tree/HEAD/trementum_cib_analysis) | Тестове завдання: пошук скоординованої активності в постах соцмереж | pandas, NetworkX, scikit-learn, LLM classification | тест нульової моделі, jackknife та перевірки чутливості, валідація розмітки, PDF-звіт |
 | [SamsungPriceAutomation](https://github.com/Shrekulka/tasks/tree/HEAD/rpa/SamsungPriceAutomation) | UiPath-рішення, що збирає ціни на Samsung з трьох магазинів та порівнює їх | UiPath Studio, Python (верифікація) | протокол тестування, лог запуску, чекер очікуваних результатів |
 | [Order management](https://github.com/Shrekulka/tasks/tree/HEAD/order-management-service) | Модуль замовлень для ERP K2: REST API для клієнтів, товарів та замовлень | Django REST Framework, TypeScript, Docker | Swagger/ReDoc, pytest |
 | [solana-webwallet](https://github.com/Shrekulka/solana-webwallet) | Telegram-бот гаманець для Solana (Devnet/Testnet) | aiogram, Solana RPC, Docker | демо-GIF у репозиторії |
-
 Мало часу? Відкрийте [AI Radar](https://github.com/Shrekulka/tasks/tree/HEAD/airadar) та [Lisovi porady](https://github.com/Shrekulka/tasks/tree/HEAD/forest_advice_bot): в обох є скріншоти, тести та інструкції з налаштування.
 
 ## Стек технологій

@@ -34,14 +34,13 @@ Python developer from Dnipro, Ukraine, working remotely. I build backend service
 
 | Project | What it does | Stack | Evidence |
 | --- | --- | --- | --- |
+| [CIB analysis](https://github.com/Shrekulka/tasks/tree/HEAD/trementum_cib_analysis) | Test assignment: detecting coordinated activity in social media posts. Configurable pipeline with statistical null models, graph analysis, and LLM classification. | pandas, NetworkX, scikit-learn, OpenRouter LLM | 72 pytest tests, null-model checks, jackknife, annotator validation, PDF report |
 | [AI Radar](https://github.com/Shrekulka/tasks/tree/HEAD/airadar) | Catalog, dashboard and side-by-side comparison of AI sites built on the freeserp.ai API | Django, OpenRouter (optional) | 90 offline tests, site plan, AI workflow write-up |
 | [Figma Style Transfer](https://github.com/Shrekulka/tasks/tree/HEAD/python_style_extractor) | Moves the visual language of one Figma design onto the layout of another and renders HTML/CSS | Python, Figma API, Playwright | 32 regression tests, `qa_report.json` release gate |
 | [Lisovi porady](https://github.com/Shrekulka/tasks/tree/HEAD/forest_advice_bot) | Telegram RAG bot that answers from uploaded documents (pdf, docx, txt) | aiogram 3, PostgreSQL + pgvector, OpenRouter, Docker | unit and integration tests, retrieval evaluation script, E2E screenshots |
-| [CIB analysis](https://github.com/Shrekulka/tasks/tree/HEAD/trementum_cib_analysis) | Test assignment: detecting coordinated activity in social media posts | pandas, NetworkX, scikit-learn, LLM classification | null-model test, jackknife and sensitivity checks, annotator validation, PDF report |
 | [SamsungPriceAutomation](https://github.com/Shrekulka/tasks/tree/HEAD/rpa/SamsungPriceAutomation) | UiPath solution that scrapes Samsung prices from three shops and compares them | UiPath Studio, Python (verification) | test protocol, run log, expected-result checker |
 | [Order management](https://github.com/Shrekulka/tasks/tree/HEAD/order-management-service) | Orders module for the K2 ERP: REST API for clients, products and orders | Django REST Framework, TypeScript, Docker | Swagger/ReDoc, pytest |
 | [solana-webwallet](https://github.com/Shrekulka/solana-webwallet) | Telegram wallet bot for Solana (Devnet/Testnet) | aiogram, Solana RPC, Docker | demo GIFs in the repository |
-
 Short on time? Open [AI Radar](https://github.com/Shrekulka/tasks/tree/HEAD/airadar) and [Lisovi porady](https://github.com/Shrekulka/tasks/tree/HEAD/forest_advice_bot): both have screenshots, tests and setup instructions.
 
 ## Tech stack

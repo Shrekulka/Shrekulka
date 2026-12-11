@@ -195,7 +195,7 @@ Exercises and study projects live in [educationalProjects](https://github.com/Sh
 
 </details>
 
-Some learning folders still have no README of their own; the list is tracked in an issue (link to be added).
+Some learning folders still have no README of their own; the list is tracked in an issue [issue](https://github.com/Shrekulka/educationalProjects/issues/1).
 
 ## Repositories
 

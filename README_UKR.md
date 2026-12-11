@@ -195,7 +195,7 @@ Python-розробник з Дніпра, Україна, працюю відд
 
 </details>
 
-У деяких навчальних папках досі немає власних README; список відстежується в issue [issue](https://github.com/Shrekulka/educationalProjects/issues/1).
+У деяких навчальних папках досі немає власних README; список відстежується в [issue](https://github.com/Shrekulka/educationalProjects/issues/1).
 
 ## Репозиторії
 

@@ -2,14 +2,14 @@
 
 [English](README.md) · [Русский](README_RUS.md) · **Українська**
 
-Python-розробник з Дніпра, Україна, працюю віддалено. Створюю бекенд-сервіси, Telegram-боти, ETL-пайплайни, автоматизацію та інструменти на базі LLM. Близько двох років фриланс-проєктів та вісім місяців у dZENcode (2024–2025).
+Python-розробник з Дніпра, Україна, працюю віддалено. Створюю бекенд-сервіси, Telegram-боти, data pipelines, автоматизацію та інструменти на базі LLM. Близько двох років фриланс-проєктів та вісім місяців у dZENcode (2024–2025).
 
-**Контакти:** Telegram: @Rurikovich_q · E-mail: shiko3232@gmail.com · LinkedIn: https://www.linkedin.com/in/roman-shtefanesa-83874440b/
+**Контакти:** [@Rurikovich_q](https://t.me/Rurikovich_q) · [LinkedIn](https://www.linkedin.com/in/roman-shtefanesa-83874440b/)
 
 ## Зміст
 
 - [З чого почати](#з-чого-почати)
-- [Вибрані проєкти](#вибрані-проєкти)
+- [Ключові проєкти](#ключові-проєкти)
 - [Стек технологій](#стек-технологій)
 - [Прикладні проєкти](#прикладні-проєкти)
 - [Навчальні проєкти](#навчальні-проєкти)
@@ -26,13 +26,13 @@ Python-розробник з Дніпра, Україна, працюю відд
 | Data analyst / data scientist | [CIB analysis](https://github.com/Shrekulka/tasks/tree/HEAD/trementum_cib_analysis) (статистика, валідація) | [AI Radar](https://github.com/Shrekulka/tasks/tree/HEAD/airadar) |
 | RPA / автоматизація | [SamsungPriceAutomation](https://github.com/Shrekulka/tasks/tree/HEAD/rpa/SamsungPriceAutomation) | [teremok_parser_task](https://github.com/Shrekulka/tasks/tree/HEAD/scraper/teremok_parser_task) |
 | QA automation / test engineer | [forest_advice_bot](https://github.com/Shrekulka/tasks/tree/HEAD/forest_advice_bot) (юніт та інтеграційні тести, заглушки для Telegram та LLM) | [AI Radar](https://github.com/Shrekulka/tasks/tree/HEAD/airadar) (офлайн-набір тестів) |
-| Data engineer / ETL | [teremok_parser_task](https://github.com/Shrekulka/tasks/tree/HEAD/scraper/teremok_parser_task) (дедублікація, валідація, експорт), [email_sorter_pro](https://github.com/Shrekulka/tasks/tree/HEAD/email_sorter_pro) | [forest_advice_bot](https://github.com/Shrekulka/tasks/tree/HEAD/forest_advice_bot) (інгестія документів) |
+| Data engineer / ETL | [teremok_parser_task](https://github.com/Shrekulka/tasks/tree/HEAD/scraper/teremok_parser_task) (дедуплікація, валідація, експорт), [email_sorter_pro](https://github.com/Shrekulka/tasks/tree/HEAD/email_sorter_pro) | [forest_advice_bot](https://github.com/Shrekulka/tasks/tree/HEAD/forest_advice_bot) (інгестія документів) |
 | Junior full-stack | [task_manager](https://github.com/Shrekulka/tasks/tree/HEAD/task_manager) (Django + HTMX) | [order-management-service](https://github.com/Shrekulka/tasks/tree/HEAD/order-management-service) (TypeScript-форма) |
 | C / C++ та системне програмування | [Проєкти на C](https://github.com/Shrekulka/educationalProjects/tree/HEAD/c): модулі ядра, сокети, зворотний проксі | [Проєкти на C++](https://github.com/Shrekulka/educationalProjects/tree/HEAD/c%2B%2B) |
 
 ## Ключові проєкти
 
-| Проєкт | Що робить | Стек | Докази |
+| Проєкт | Що робить | Стек | Підтвердження |
 | --- | --- | --- | --- |
 | [CIB analysis](https://github.com/Shrekulka/tasks/tree/HEAD/trementum_cib_analysis) | Тестове завдання: пошук скоординованої активності в соцмережах. Конфігурований пайплайн зі статистичними нульовими моделями, графовим аналізом та LLM-класифікацією. | pandas, NetworkX, scikit-learn, OpenRouter LLM | 72 тести pytest, перевірки нульової моделі, jackknife, валідація розмітки, PDF-звіт |
 | [AI Radar](https://github.com/Shrekulka/tasks/tree/HEAD/airadar) | Каталог, дашборд та порівняння AI-сайтів на базі API freeserp.ai | Django, OpenRouter (опціонально) | 90 офлайн-тестів, план сайту, опис AI-пайплайну |
@@ -40,7 +40,8 @@ Python-розробник з Дніпра, Україна, працюю відд
 | [Lisovi porady](https://github.com/Shrekulka/tasks/tree/HEAD/forest_advice_bot) | Telegram RAG-бот, що відповідає за завантаженими документами (pdf, docx, txt) | aiogram 3, PostgreSQL + pgvector, OpenRouter, Docker | юніт та інтеграційні тести, скрипт оцінки пошуку, E2E скріншоти |
 | [SamsungPriceAutomation](https://github.com/Shrekulka/tasks/tree/HEAD/rpa/SamsungPriceAutomation) | UiPath-рішення, що збирає ціни на Samsung з трьох магазинів та порівнює їх | UiPath Studio, Python (верифікація) | протокол тестування, лог запуску, чекер очікуваних результатів |
 | [Order management](https://github.com/Shrekulka/tasks/tree/HEAD/order-management-service) | Модуль замовлень для ERP K2: REST API для клієнтів, товарів та замовлень | Django REST Framework, TypeScript, Docker | Swagger/ReDoc, pytest |
-| [solana-webwallet](https://github.com/Shrekulka/solana-webwallet) | Telegram-бот гаманець для Solana (Devnet/Testnet) | aiogram, Solana RPC, Docker | демо-GIF у репозиторії |
+| [solana-webwallet](https://github.com/Shrekulka/solana-webwallet) | Telegram-бот-гаманець для Solana (Devnet/Testnet) | aiogram, Solana RPC, Docker | демо-GIF у репозиторії |
+
 Мало часу? Відкрийте [AI Radar](https://github.com/Shrekulka/tasks/tree/HEAD/airadar) та [Lisovi porady](https://github.com/Shrekulka/tasks/tree/HEAD/forest_advice_bot): в обох є скріншоти, тести та інструкції з налаштування.
 
 ## Стек технологій
@@ -59,16 +60,26 @@ Python-розробник з Дніпра, Україна, працюю відд
 
 Клієнтська робота, оплачувані тестові завдання та особисті інструменти. Усі вони знаходяться в репозиторії [tasks](https://github.com/Shrekulka/tasks).
 
+### Data Science та аналітика
+
+<details>
+<summary>1 проєкт: статистичний аналіз, графова кластеризація, валідація LLM</summary>
+
+| Проєкт | Що робить |
+| --- | --- |
+| [CIB analysis](https://github.com/Shrekulka/tasks/tree/HEAD/trementum_cib_analysis) | Конфігурований пайплайн: детектори, граф схожості, нульова модель, мітки LLM, валідація |
+
+</details>
+
 ### AI та LLM
 
 <details>
-<summary>5 проєктів: RAG, LLM-класифікація, перенесення дизайну, аналіз профілів</summary>
+<summary>4 проєкти: RAG, перенесення дизайну, аналіз профілів</summary>
 
 | Проєкт | Що робить |
 | --- | --- |
 | [AI Radar](https://github.com/Shrekulka/tasks/tree/HEAD/airadar) | Django-додаток на API freeserp.ai: каталог з фільтрами, дашборд, порівняння 2–3 сайтів, опціональний AI-вердикт |
 | [Lisovi porady](https://github.com/Shrekulka/tasks/tree/HEAD/forest_advice_bot) | Telegram RAG-бот на PostgreSQL + pgvector з безкоштовними моделями OpenRouter |
-| [CIB analysis](https://github.com/Shrekulka/tasks/tree/HEAD/trementum_cib_analysis) | Конфігурований пайплайн: детектори, граф схожості, нульова модель, мітки LLM, валідація |
 | [Figma Style Transfer](https://github.com/Shrekulka/tasks/tree/HEAD/python_style_extractor) | Витягує два файли Figma, переносить палітру, типографіку та тіні, рендерить адаптивну сторінку, перевіряє результат на трьох в'юпортах |
 | [date_assistant](https://github.com/Shrekulka/tasks/tree/HEAD/date_assistant) | Аналізує публічні профілі Instagram через кількох LLM-провайдерів (OpenAI, Claude, DeepSeek) |
 
@@ -107,7 +118,7 @@ Python-розробник з Дніпра, Україна, працюю відд
 
 | Проєкт | Що робить |
 | --- | --- |
-| [teremok_parser_task](https://github.com/Shrekulka/tasks/tree/HEAD/scraper/teremok_parser_task) | Оплачуване тестове завдання: 200 останніх оголошень у 5 категоріях, дві стратегії відбору, дворівнева дедублікація, валідація перед експортом |
+| [teremok_parser_task](https://github.com/Shrekulka/tasks/tree/HEAD/scraper/teremok_parser_task) | Оплачуване тестове завдання: 200 останніх оголошень у 5 категоріях, дві стратегії відбору, дворівнева дедуплікація, валідація перед експортом |
 | [braincomua_project](https://github.com/Shrekulka/tasks/tree/HEAD/braincomua_project) | Один каталог товарів, спарсений трьома способами (Requests, Selenium, Playwright) та збережений через моделі Django |
 | [artikul_price_tracker](https://github.com/Shrekulka/tasks/tree/HEAD/scraper/artikul_price_tracker) | Selenium-трекер цін для Wildberries зі звітами в Excel |
 | [email_sorter_pro](https://github.com/Shrekulka/tasks/tree/HEAD/email_sorter_pro) | Сортує великі списки email за країною домену; потоковий дизайн для файлів до 200 ГБ |

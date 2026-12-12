@@ -4,7 +4,7 @@
 
 Python developer from Dnipro, Ukraine, working remotely. I build backend services, Telegram bots, data pipelines, automation and LLM-based tools. About two years of freelance projects plus eight months at dZENcode (2024–2025).
 
-**Contacts:** Telegram: @Rurikovich_q · E-mail: shiko3232@gmail.com · LinkedIn: https://www.linkedin.com/in/roman-shtefanesa-83874440b/
+**Contacts:** [@Rurikovich_q](https://t.me/Rurikovich_q) · [LinkedIn](https://www.linkedin.com/in/roman-shtefanesa-83874440b/)
 
 ## Contents
 
@@ -41,6 +41,7 @@ Python developer from Dnipro, Ukraine, working remotely. I build backend service
 | [SamsungPriceAutomation](https://github.com/Shrekulka/tasks/tree/HEAD/rpa/SamsungPriceAutomation) | UiPath solution that scrapes Samsung prices from three shops and compares them | UiPath Studio, Python (verification) | test protocol, run log, expected-result checker |
 | [Order management](https://github.com/Shrekulka/tasks/tree/HEAD/order-management-service) | Orders module for the K2 ERP: REST API for clients, products and orders | Django REST Framework, TypeScript, Docker | Swagger/ReDoc, pytest |
 | [solana-webwallet](https://github.com/Shrekulka/solana-webwallet) | Telegram wallet bot for Solana (Devnet/Testnet) | aiogram, Solana RPC, Docker | demo GIFs in the repository |
+
 Short on time? Open [AI Radar](https://github.com/Shrekulka/tasks/tree/HEAD/airadar) and [Lisovi porady](https://github.com/Shrekulka/tasks/tree/HEAD/forest_advice_bot): both have screenshots, tests and setup instructions.
 
 ## Tech stack
@@ -59,16 +60,26 @@ Short on time? Open [AI Radar](https://github.com/Shrekulka/tasks/tree/HEAD/aira
 
 Client work, paid test assignments and personal tools. All of them live in the [tasks](https://github.com/Shrekulka/tasks) repository.
 
+### Data Science & Analytics
+
+<details>
+<summary>1 project: statistical analysis, graph clustering, LLM validation</summary>
+
+| Project | What it does |
+| --- | --- |
+| [CIB analysis](https://github.com/Shrekulka/tasks/tree/HEAD/trementum_cib_analysis) | Config-driven pipeline: detectors, similarity graph, null model, LLM labels, validation |
+
+</details>
+
 ### AI and LLM
 
 <details>
-<summary>5 projects: RAG, LLM classification, design transfer, profile analysis</summary>
+<summary>4 projects: RAG, LLM classification, design transfer, profile analysis</summary>
 
 | Project | What it does |
 | --- | --- |
 | [AI Radar](https://github.com/Shrekulka/tasks/tree/HEAD/airadar) | Django app on the freeserp.ai API: catalog with filters, dashboard, comparison of 2–3 sites, optional AI verdict |
 | [Lisovi porady](https://github.com/Shrekulka/tasks/tree/HEAD/forest_advice_bot) | Telegram RAG bot on PostgreSQL + pgvector with free OpenRouter models |
-| [CIB analysis](https://github.com/Shrekulka/tasks/tree/HEAD/trementum_cib_analysis) | Config-driven pipeline: detectors, similarity graph, null model, LLM labels, validation |
 | [Figma Style Transfer](https://github.com/Shrekulka/tasks/tree/HEAD/python_style_extractor) | Extracts two Figma files, transfers palette, type and shadows, renders a responsive page, checks the result on three viewports |
 | [date_assistant](https://github.com/Shrekulka/tasks/tree/HEAD/date_assistant) | Analyzes public Instagram profiles through several LLM providers (OpenAI, Claude, DeepSeek) |
 
@@ -195,6 +206,7 @@ Exercises and study projects live in [educationalProjects](https://github.com/Sh
 </details>
 
 Some learning folders still have no README of their own; the list is tracked in an [issue](https://github.com/Shrekulka/educationalProjects/issues/1).
+
 ## Repositories
 
 | Repository | Contents |

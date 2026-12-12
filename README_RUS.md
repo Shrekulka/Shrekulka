@@ -2,9 +2,9 @@
 
 [English](README.md) · **Русский** · [Українська](README_UKR.md)
 
-Python-разработчик из Днепра, Украина, работаю удаленно. Создаю бэкенд-сервисы, Telegram-боты, ETL-пайплайны, автоматизацию и инструменты на базе LLM. Около двух лет фриланс-проектов и восемь месяцев в dZENcode (2024–2025).
+Python-разработчик из Днепра, Украина, работаю удаленно. Создаю бэкенд-сервисы, Telegram-боты, data pipelines, автоматизацию и инструменты на базе LLM. Около двух лет фриланс-проектов и восемь месяцев в dZENcode (2024–2025).
 
-**Контакты:** Telegram: @Rurikovich_q · E-mail: shiko3232@gmail.com · LinkedIn: https://www.linkedin.com/in/roman-shtefanesa-83874440b/
+**Контакты:** [@Rurikovich_q](https://t.me/Rurikovich_q) · [LinkedIn](https://www.linkedin.com/in/roman-shtefanesa-83874440b/)
 
 ## Содержание
 
@@ -32,7 +32,7 @@ Python-разработчик из Днепра, Украина, работаю 
 
 ## Избранные проекты
 
-| Проект | Что делает | Стек | Доказательства |
+| Проект | Что делает | Стек | Подтверждение |
 | --- | --- | --- | --- |
 | [CIB analysis](https://github.com/Shrekulka/tasks/tree/HEAD/trementum_cib_analysis) | Тестовое задание: поиск скоординированной активности в соцсетях. Конфигурируемый пайплайн со статистическими нулевыми моделями, графовым анализом и LLM-классификацией. | pandas, NetworkX, scikit-learn, OpenRouter LLM | 72 теста pytest, проверки нулевой модели, jackknife, валидация разметки, PDF-отчет |
 | [AI Radar](https://github.com/Shrekulka/tasks/tree/HEAD/airadar) | Каталог, дашборд и сравнение AI-сайтов на базе API freeserp.ai | Django, OpenRouter (опционально) | 90 офлайн-тестов, план сайта, описание AI-пайплайна |
@@ -40,7 +40,8 @@ Python-разработчик из Днепра, Украина, работаю 
 | [Lisovi porady](https://github.com/Shrekulka/tasks/tree/HEAD/forest_advice_bot) | Telegram RAG-бот, отвечающий по загруженным документам (pdf, docx, txt) | aiogram 3, PostgreSQL + pgvector, OpenRouter, Docker | юнит и интеграционные тесты, скрипт оценки поиска, E2E скриншоты |
 | [SamsungPriceAutomation](https://github.com/Shrekulka/tasks/tree/HEAD/rpa/SamsungPriceAutomation) | UiPath-решение, собирающее цены на Samsung из трех магазинов и сравнивающее их | UiPath Studio, Python (верификация) | протокол тестирования, лог запуска, чекер ожидаемых результатов |
 | [Order management](https://github.com/Shrekulka/tasks/tree/HEAD/order-management-service) | Модуль заказов для ERP K2: REST API для клиентов, товаров и заказов | Django REST Framework, TypeScript, Docker | Swagger/ReDoc, pytest |
-| [solana-webwallet](https://github.com/Shrekulka/solana-webwallet) | Telegram-бот кошелек для Solana (Devnet/Testnet) | aiogram, Solana RPC, Docker | демо-GIF в репозитории |
+| [solana-webwallet](https://github.com/Shrekulka/solana-webwallet) | Telegram-бот-кошелёк для Solana (Devnet/Testnet) | aiogram, Solana RPC, Docker | демо-GIF в репозитории |
+
 Мало времени? Откройте [AI Radar](https://github.com/Shrekulka/tasks/tree/HEAD/airadar) и [Lisovi porady](https://github.com/Shrekulka/tasks/tree/HEAD/forest_advice_bot): у обоих есть скриншоты, тесты и инструкции по настройке.
 
 ## Стек технологий
@@ -59,16 +60,26 @@ Python-разработчик из Днепра, Украина, работаю 
 
 Клиентская работа, оплачиваемые тестовые задания и личные инструменты. Все они находятся в репозитории [tasks](https://github.com/Shrekulka/tasks).
 
+### Data Science и аналитика
+
+<details>
+<summary>1 проект: статистический анализ, графовая кластеризация, валидация LLM</summary>
+
+| Проект | Что делает |
+| --- | --- |
+| [CIB analysis](https://github.com/Shrekulka/tasks/tree/HEAD/trementum_cib_analysis) | Конфигурируемый пайплайн: детекторы, граф схожести, нулевая модель, метки LLM, валидация |
+
+</details>
+
 ### AI и LLM
 
 <details>
-<summary>5 проектов: RAG, LLM-классификация, перенос дизайна, анализ профилей</summary>
+<summary>4 проекта: RAG, перенос дизайна, анализ профилей</summary>
 
 | Проект | Что делает |
 | --- | --- |
 | [AI Radar](https://github.com/Shrekulka/tasks/tree/HEAD/airadar) | Django-приложение на API freeserp.ai: каталог с фильтрами, дашборд, сравнение 2–3 сайтов, опциональный AI-вердикт |
 | [Lisovi porady](https://github.com/Shrekulka/tasks/tree/HEAD/forest_advice_bot) | Telegram RAG-бот на PostgreSQL + pgvector с бесплатными моделями OpenRouter |
-| [CIB analysis](https://github.com/Shrekulka/tasks/tree/HEAD/trementum_cib_analysis) | Конфигурируемый пайплайн: детекторы, граф схожести, нулевая модель, метки LLM, валидация |
 | [Figma Style Transfer](https://github.com/Shrekulka/tasks/tree/HEAD/python_style_extractor) | Извлекает два файла Figma, переносит палитру, типографику и тени, рендерит адаптивную страницу, проверяет результат на трех вьюпортах |
 | [date_assistant](https://github.com/Shrekulka/tasks/tree/HEAD/date_assistant) | Анализирует публичные профили Instagram через несколько LLM-провайдеров (OpenAI, Claude, DeepSeek) |
 
@@ -94,7 +105,7 @@ Python-разработчик из Днепра, Украина, работаю 
 | Проект | Что делает |
 | --- | --- |
 | [auto_ria_tracker](https://github.com/Shrekulka/tasks/tree/HEAD/auto_ria_tracker) | Проверяет объявления AUTO.RIA по расписанию, сравнивает с локальной базой SQLite и отправляет оповещения через aiogram 3 |
-| [solana-webwallet](https://github.com/Shrekulka/solana-webwallet) | Отдельный репозиторий: бот-кошелек для Solana |
+| [solana-webwallet](https://github.com/Shrekulka/solana-webwallet) | Отдельный репозиторий: бот-кошелёк для Solana |
 
 Больше ботов: [примеры на aiogram 2 и 3](https://github.com/Shrekulka/educationalProjects/tree/HEAD/python/bots).
 

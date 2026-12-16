@@ -25,6 +25,7 @@ Python-розробник з Дніпра, Україна, працюю відд
 | AI / LLM інженер | [forest_advice_bot](https://github.com/Shrekulka/tasks/tree/HEAD/forest_advice_bot) (RAG), [llm_langchain_portfolio](https://github.com/Shrekulka/educationalProjects/tree/HEAD/python/ai/llm_langchain_portfolio) | [CIB analysis](https://github.com/Shrekulka/tasks/tree/HEAD/trementum_cib_analysis) |
 | Data analyst / data scientist | [CIB analysis](https://github.com/Shrekulka/tasks/tree/HEAD/trementum_cib_analysis) (статистика, валідація) | [AI Radar](https://github.com/Shrekulka/tasks/tree/HEAD/airadar) |
 | RPA / автоматизація | [SamsungPriceAutomation](https://github.com/Shrekulka/tasks/tree/HEAD/rpa/SamsungPriceAutomation) | [teremok_parser_task](https://github.com/Shrekulka/tasks/tree/HEAD/scraper/teremok_parser_task) |
+| DevOps / системне адміністрування (junior) | [order-management-service](https://github.com/Shrekulka/tasks/blob/HEAD/order-management-service/docker-compose.yml), [task_manager](https://github.com/Shrekulka/tasks/blob/HEAD/task_manager/docker-compose.prod.yml): Docker Compose для dev і prod | [dns_proxy_blacklist](https://github.com/Shrekulka/educationalProjects/tree/HEAD/python/web/dns_proxy_blacklist), [net_port_scanner](https://github.com/Shrekulka/educationalProjects/tree/HEAD/python/web/net_port_scanner) |
 | QA automation / test engineer | [forest_advice_bot](https://github.com/Shrekulka/tasks/tree/HEAD/forest_advice_bot) (юніт та інтеграційні тести, заглушки для Telegram та LLM) | [AI Radar](https://github.com/Shrekulka/tasks/tree/HEAD/airadar) (офлайн-набір тестів) |
 | Data engineer / ETL | [teremok_parser_task](https://github.com/Shrekulka/tasks/tree/HEAD/scraper/teremok_parser_task) (дедуплікація, валідація, експорт), [email_sorter_pro](https://github.com/Shrekulka/tasks/tree/HEAD/email_sorter_pro) | [forest_advice_bot](https://github.com/Shrekulka/tasks/tree/HEAD/forest_advice_bot) (інгестія документів) |
 | Junior full-stack | [task_manager](https://github.com/Shrekulka/tasks/tree/HEAD/task_manager) (Django + HTMX) | [order-management-service](https://github.com/Shrekulka/tasks/tree/HEAD/order-management-service) (TypeScript-форма) |
@@ -81,7 +82,7 @@ Python-розробник з Дніпра, Україна, працюю відд
 | [AI Radar](https://github.com/Shrekulka/tasks/tree/HEAD/airadar) | Django-додаток на API freeserp.ai: каталог з фільтрами, дашборд, порівняння 2–3 сайтів, опціональний AI-вердикт |
 | [Lisovi porady](https://github.com/Shrekulka/tasks/tree/HEAD/forest_advice_bot) | Telegram RAG-бот на PostgreSQL + pgvector з безкоштовними моделями OpenRouter |
 | [Figma Style Transfer](https://github.com/Shrekulka/tasks/tree/HEAD/python_style_extractor) | Витягує два файли Figma, переносить палітру, типографіку та тіні, рендерить адаптивну сторінку, перевіряє результат на трьох в'юпортах |
-| [date_assistant](https://github.com/Shrekulka/tasks/tree/HEAD/date_assistant) | Аналізує публічні профілі Instagram через кількох LLM-провайдерів (OpenAI, Claude, DeepSeek) |
+| [date_assistant](https://github.com/Shrekulka/tasks/tree/HEAD/date_assistant) | Профіль Instagram → інтереси → рекомендація серіалу → перевірка доступності у Watchmode; за замовчуванням безкоштовні моделі OpenRouter, опційно Claude, OpenAI та DeepSeek; mock-режими й офлайн-тести |
 
 </details>
 
@@ -120,7 +121,7 @@ Python-розробник з Дніпра, Україна, працюю відд
 | --- | --- |
 | [teremok_parser_task](https://github.com/Shrekulka/tasks/tree/HEAD/scraper/teremok_parser_task) | Оплачуване тестове завдання: 200 останніх оголошень у 5 категоріях, дві стратегії відбору, дворівнева дедуплікація, валідація перед експортом |
 | [braincomua_project](https://github.com/Shrekulka/tasks/tree/HEAD/braincomua_project) | Один каталог товарів, спарсений трьома способами (Requests, Selenium, Playwright) та збережений через моделі Django |
-| [artikul_price_tracker](https://github.com/Shrekulka/tasks/tree/HEAD/scraper/artikul_price_tracker) | Selenium-трекер цін для Wildberries зі звітами в Excel |
+| [artikul_price_tracker](https://github.com/Shrekulka/tasks/tree/HEAD/scraper/artikul_price_tracker) | Selenium-трекер цін для Foxtrot і Rozetka (Wildberries опційно): на вході артикули або посилання, на виході звіт Excel та історія в CSV |
 | [email_sorter_pro](https://github.com/Shrekulka/tasks/tree/HEAD/email_sorter_pro) | Сортує великі списки email за країною домену; потоковий дизайн для файлів до 200 ГБ |
 
 </details>
@@ -128,13 +129,26 @@ Python-розробник з Дніпра, Україна, працюю відд
 ### Автоматизація
 
 <details>
-<summary>3 проєкти: RPA, масова розсилка</summary>
+<summary>2 проєкти: RPA, масова розсилка</summary>
 
 | Проєкт | Що робить |
 | --- | --- |
 | [SamsungPriceAutomation](https://github.com/Shrekulka/tasks/tree/HEAD/rpa/SamsungPriceAutomation) | UiPath: парсинг трьох магазинів, порівняння цін, результати в Excel, протокол тестування |
 | [email_blast](https://github.com/Shrekulka/tasks/tree/HEAD/email_blast) | Надсилає персоналізовані розсилки з CSV-файлів та логує кожну доставку |
-| [fat32_disk_emulation](https://github.com/Shrekulka/tasks/tree/HEAD/fat32_disk_emulation) | Консольний емулятор 20 МБ образу FAT32 з командами dir, cd, mkdir, create, cat та rename |
+
+</details>
+
+### DevOps та системні завдання
+
+<details>
+<summary>Docker-середовища, мережеві інструменти, внутрішня будова Linux</summary>
+
+| Галузь | Підтвердження |
+| --- | --- |
+| Контейнери, dev і prod | [order-management-service](https://github.com/Shrekulka/tasks/blob/HEAD/order-management-service/docker-compose.yml) (Compose base + [override](https://github.com/Shrekulka/tasks/blob/HEAD/order-management-service/docker-compose.override.yml), [prod entrypoint](https://github.com/Shrekulka/tasks/blob/HEAD/order-management-service/entrypoint.prod.sh)), [task_manager](https://github.com/Shrekulka/tasks/blob/HEAD/task_manager/docker-compose.prod.yml) ([dev](https://github.com/Shrekulka/tasks/blob/HEAD/task_manager/docker-compose.dev.yml)), [forest_advice_bot](https://github.com/Shrekulka/tasks/blob/HEAD/forest_advice_bot/docker-compose.yml) (запуск і health check на [скриншоті](https://github.com/Shrekulka/tasks/blob/HEAD/forest_advice_bot/docs/screenshots/03-docker-startup-and-health.png)), [email_sorter_pro](https://github.com/Shrekulka/tasks/blob/HEAD/email_sorter_pro/Dockerfile), [solana-webwallet](https://github.com/Shrekulka/solana-webwallet/blob/HEAD/compose/docker-compose.yml) |
+| Сервер застосунків | [Конфігурація Gunicorn](https://github.com/Shrekulka/tasks/blob/HEAD/airadar/gunicorn.conf.py) в AI Radar |
+| Мережа | [DNS-проксі з blacklist](https://github.com/Shrekulka/educationalProjects/tree/HEAD/python/web/dns_proxy_blacklist), [асинхронний TCP-сканер портів](https://github.com/Shrekulka/educationalProjects/tree/HEAD/python/web/net_port_scanner), [клон netcat, сканер, TCP-проксі](https://github.com/Shrekulka/educationalProjects/tree/HEAD/python/black_hat_python), [зворотний SOCKS5-проксі на C](https://github.com/Shrekulka/educationalProjects/tree/HEAD/c/network_programming/reverse_socks5_proxy) |
+| Внутрішня будова Linux | [модулі ядра](https://github.com/Shrekulka/educationalProjects/tree/HEAD/c/Linux_kernel_modules), [емулятор диска FAT32](https://github.com/Shrekulka/tasks/tree/HEAD/fat32_disk_emulation) |
 
 </details>
 
@@ -220,23 +234,32 @@ Python-розробник з Дніпра, Україна, працюю відд
 <details>
 <summary>Показати верхньорівневі папки кожного репозиторію</summary>
 
-```text
-tasks/
-├── airadar/                 ├── forest_advice_bot/
-├── auto_ria_tracker/        ├── order-management-service/
-├── braincomua_project/      ├── python_style_extractor/
-├── date_assistant/          ├── rpa/SamsungPriceAutomation/
-├── email_blast/             ├── scraper/
-├── email_sorter_pro/        ├── task_manager/
-├── fat32_disk_emulation/    └── trementum_cib_analysis/
+```bash
+📁 tasks/                           # Клієнтські, тестові та прикладні проєкти
+│
+├── 📁 airadar/                     # Django-каталог AI-сайтів (API freeserp.ai)
+├── 📁 auto_ria_tracker/            # Telegram-сповіщення за оголошеннями AUTO.RIA
+├── 📁 braincomua_project/          # Парсинг каталогу: Requests, Selenium, Playwright
+├── 📁 date_assistant/              # Профіль Instagram → рекомендація серіалу
+├── 📁 email_blast/                 # Персоналізовані розсилки з CSV
+├── 📁 email_sorter_pro/            # Сортування списків e-mail за країною домену
+├── 📁 fat32_disk_emulation/        # Емулятор образу диска FAT32
+├── 📁 forest_advice_bot/           # Telegram RAG-бот (PostgreSQL + pgvector)
+├── 📁 order-management-service/    # DRF API клієнтів, товарів і замовлень
+├── 📁 python_style_extractor/      # Перенесення стилю між макетами Figma
+├── 📁 rpa/SamsungPriceAutomation/  # UiPath: порівняння цін трьох магазинів
+├── 📁 scraper/                     # Парсери та трекери цін
+├── 📁 task_manager/                # Таск-борд на Django + HTMX
+└── 📁 trementum_cib_analysis/      # Аналіз постів у соцмережах (CIB)
 
-educationalProjects/
-├── c/
-├── c++/
-└── python/
-    ├── ai/
-    ├── bots/
-    ├── console_utilities/
-    └── ...
+📁 educationalProjects/             # Навчальні проєкти
+│
+├── 📁 c/                           # Системне та мережеве програмування
+├── 📁 c++/                         # Алгоритми та ООП
+└── 📁 python/                      # Python за темами
+    ├── 📁 ai/                      # AI та API
+    ├── 📁 bots/                    # Telegram-боти
+    ├── 📁 console_utilities/       # Невеликі консольні програми
+    └── ...                        # Інші теми
 
-solana-webwallet/
+📁 solana-webwallet/                # Бот-гаманець Solana

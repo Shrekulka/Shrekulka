@@ -25,6 +25,7 @@ Python developer from Dnipro, Ukraine, working remotely. I build backend service
 | AI / LLM engineer | [forest_advice_bot](https://github.com/Shrekulka/tasks/tree/HEAD/forest_advice_bot) (RAG), [llm_langchain_portfolio](https://github.com/Shrekulka/educationalProjects/tree/HEAD/python/ai/llm_langchain_portfolio) | [CIB analysis](https://github.com/Shrekulka/tasks/tree/HEAD/trementum_cib_analysis) |
 | Data analyst / data scientist | [CIB analysis](https://github.com/Shrekulka/tasks/tree/HEAD/trementum_cib_analysis) (statistics, validation) | [AI Radar](https://github.com/Shrekulka/tasks/tree/HEAD/airadar) |
 | RPA / automation | [SamsungPriceAutomation](https://github.com/Shrekulka/tasks/tree/HEAD/rpa/SamsungPriceAutomation) | [teremok_parser_task](https://github.com/Shrekulka/tasks/tree/HEAD/scraper/teremok_parser_task) |
+| DevOps / system administration (junior) | [order-management-service](https://github.com/Shrekulka/tasks/blob/HEAD/order-management-service/docker-compose.yml), [task_manager](https://github.com/Shrekulka/tasks/blob/HEAD/task_manager/docker-compose.prod.yml): Docker Compose for dev and prod | [dns_proxy_blacklist](https://github.com/Shrekulka/educationalProjects/tree/HEAD/python/web/dns_proxy_blacklist), [net_port_scanner](https://github.com/Shrekulka/educationalProjects/tree/HEAD/python/web/net_port_scanner) |
 | QA automation / test engineer | [forest_advice_bot](https://github.com/Shrekulka/tasks/tree/HEAD/forest_advice_bot) (unit and integration tests, fakes for Telegram and the LLM) | [AI Radar](https://github.com/Shrekulka/tasks/tree/HEAD/airadar) (offline test suite) |
 | Data engineer / ETL | [teremok_parser_task](https://github.com/Shrekulka/tasks/tree/HEAD/scraper/teremok_parser_task) (dedup, validation gate, export), [email_sorter_pro](https://github.com/Shrekulka/tasks/tree/HEAD/email_sorter_pro) | [forest_advice_bot](https://github.com/Shrekulka/tasks/tree/HEAD/forest_advice_bot) (document ingestion) |
 | Junior full-stack | [task_manager](https://github.com/Shrekulka/tasks/tree/HEAD/task_manager) (Django + HTMX) | [order-management-service](https://github.com/Shrekulka/tasks/tree/HEAD/order-management-service) (TypeScript form) |
@@ -81,7 +82,7 @@ Client work, paid test assignments and personal tools. All of them live in the [
 | [AI Radar](https://github.com/Shrekulka/tasks/tree/HEAD/airadar) | Django app on the freeserp.ai API: catalog with filters, dashboard, comparison of 2–3 sites, optional AI verdict |
 | [Lisovi porady](https://github.com/Shrekulka/tasks/tree/HEAD/forest_advice_bot) | Telegram RAG bot on PostgreSQL + pgvector with free OpenRouter models |
 | [Figma Style Transfer](https://github.com/Shrekulka/tasks/tree/HEAD/python_style_extractor) | Extracts two Figma files, transfers palette, type and shadows, renders a responsive page, checks the result on three viewports |
-| [date_assistant](https://github.com/Shrekulka/tasks/tree/HEAD/date_assistant) | Analyzes public Instagram profiles through several LLM providers (OpenAI, Claude, DeepSeek) |
+| [date_assistant](https://github.com/Shrekulka/tasks/tree/HEAD/date_assistant) | Instagram profile → interests → series recommendation → availability check on Watchmode; OpenRouter free models by default, Claude, OpenAI and DeepSeek optional; mock modes and offline tests |
 
 </details>
 
@@ -120,7 +121,7 @@ More bots: [aiogram 2 and 3 examples](https://github.com/Shrekulka/educationalPr
 | --- | --- |
 | [teremok_parser_task](https://github.com/Shrekulka/tasks/tree/HEAD/scraper/teremok_parser_task) | Paid test assignment: 200 latest listings in 5 categories, two selection strategies, two-level deduplication, validation gate before export |
 | [braincomua_project](https://github.com/Shrekulka/tasks/tree/HEAD/braincomua_project) | One product catalog scraped three ways (Requests, Selenium, Playwright) and stored through Django models |
-| [artikul_price_tracker](https://github.com/Shrekulka/tasks/tree/HEAD/scraper/artikul_price_tracker) | Selenium price tracker for Wildberries with Excel reports |
+| [artikul_price_tracker](https://github.com/Shrekulka/tasks/tree/HEAD/scraper/artikul_price_tracker) | Selenium price tracker for Foxtrot and Rozetka (Wildberries optional): article numbers or URLs in, Excel report and CSV history out |
 | [email_sorter_pro](https://github.com/Shrekulka/tasks/tree/HEAD/email_sorter_pro) | Sorts large e-mail lists by country of the domain; streaming design for files up to 200 GB |
 
 </details>
@@ -128,13 +129,26 @@ More bots: [aiogram 2 and 3 examples](https://github.com/Shrekulka/educationalPr
 ### Automation
 
 <details>
-<summary>3 projects: RPA, bulk mailing</summary>
+<summary>2 projects: RPA, bulk mailing</summary>
 
 | Project | What it does |
 | --- | --- |
 | [SamsungPriceAutomation](https://github.com/Shrekulka/tasks/tree/HEAD/rpa/SamsungPriceAutomation) | UiPath: scraping of three shops, price comparison, results in Excel, test protocol |
 | [email_blast](https://github.com/Shrekulka/tasks/tree/HEAD/email_blast) | Sends personalized newsletters from CSV files and logs every delivery |
-| [fat32_disk_emulation](https://github.com/Shrekulka/tasks/tree/HEAD/fat32_disk_emulation) | Console emulator of a 20 MB FAT32 image with dir, cd, mkdir, create, cat and rename |
+
+</details>
+
+### DevOps and systems
+
+<details>
+<summary>Docker setups, networking tools, Linux internals</summary>
+
+| Area | Evidence |
+| --- | --- |
+| Containers, dev and prod | [order-management-service](https://github.com/Shrekulka/tasks/blob/HEAD/order-management-service/docker-compose.yml) (Compose base + [override](https://github.com/Shrekulka/tasks/blob/HEAD/order-management-service/docker-compose.override.yml), [prod entrypoint](https://github.com/Shrekulka/tasks/blob/HEAD/order-management-service/entrypoint.prod.sh)), [task_manager](https://github.com/Shrekulka/tasks/blob/HEAD/task_manager/docker-compose.prod.yml) ([dev](https://github.com/Shrekulka/tasks/blob/HEAD/task_manager/docker-compose.dev.yml)), [forest_advice_bot](https://github.com/Shrekulka/tasks/blob/HEAD/forest_advice_bot/docker-compose.yml) (startup and health check in a [screenshot](https://github.com/Shrekulka/tasks/blob/HEAD/forest_advice_bot/docs/screenshots/03-docker-startup-and-health.png)), [email_sorter_pro](https://github.com/Shrekulka/tasks/blob/HEAD/email_sorter_pro/Dockerfile), [solana-webwallet](https://github.com/Shrekulka/solana-webwallet/blob/HEAD/compose/docker-compose.yml) |
+| Application server | [Gunicorn config](https://github.com/Shrekulka/tasks/blob/HEAD/airadar/gunicorn.conf.py) in AI Radar |
+| Networking | [DNS proxy with blacklists](https://github.com/Shrekulka/educationalProjects/tree/HEAD/python/web/dns_proxy_blacklist), [asynchronous TCP port scanner](https://github.com/Shrekulka/educationalProjects/tree/HEAD/python/web/net_port_scanner), [netcat clone, scanner, TCP proxy](https://github.com/Shrekulka/educationalProjects/tree/HEAD/python/black_hat_python), [reverse SOCKS5 proxy in C](https://github.com/Shrekulka/educationalProjects/tree/HEAD/c/network_programming/reverse_socks5_proxy) |
+| Linux internals | [kernel modules](https://github.com/Shrekulka/educationalProjects/tree/HEAD/c/Linux_kernel_modules), [FAT32 disk emulator](https://github.com/Shrekulka/tasks/tree/HEAD/fat32_disk_emulation) |
 
 </details>
 
@@ -220,26 +234,35 @@ Some learning folders still have no README of their own; the list is tracked in 
 <details>
 <summary>Show the top-level folders of each repository</summary>
 
-```text
-tasks/
-├── airadar/                 ├── forest_advice_bot/
-├── auto_ria_tracker/        ├── order-management-service/
-├── braincomua_project/      ├── python_style_extractor/
-├── date_assistant/          ├── rpa/SamsungPriceAutomation/
-├── email_blast/             ├── scraper/
-├── email_sorter_pro/        ├── task_manager/
-├── fat32_disk_emulation/    └── trementum_cib_analysis/
+```bash
+📁 tasks/                           # Client, test and applied projects
+│
+├── 📁 airadar/                     # Django catalog of AI sites (freeserp.ai API)
+├── 📁 auto_ria_tracker/            # Telegram alerts for AUTO.RIA listings
+├── 📁 braincomua_project/          # Catalog scraping: Requests, Selenium, Playwright
+├── 📁 date_assistant/              # Instagram profile → series recommendation
+├── 📁 email_blast/                 # Personalized newsletters from CSV
+├── 📁 email_sorter_pro/            # Sorting e-mail lists by domain country
+├── 📁 fat32_disk_emulation/        # FAT32 disk image emulator
+├── 📁 forest_advice_bot/           # Telegram RAG bot (PostgreSQL + pgvector)
+├── 📁 order-management-service/    # DRF API for clients, products and orders
+├── 📁 python_style_extractor/      # Figma design style transfer
+├── 📁 rpa/SamsungPriceAutomation/  # UiPath: price comparison in three shops
+├── 📁 scraper/                     # Scrapers and price trackers
+├── 📁 task_manager/                # Django + HTMX task board
+└── 📁 trementum_cib_analysis/      # Social media posts analysis (CIB)
 
-educationalProjects/
-├── c/
-├── c++/
-└── python/
-    ├── ai/
-    ├── bots/
-    ├── console_utilities/
-    └── ...
+📁 educationalProjects/             # Learning projects
+│
+├── 📁 c/                           # Systems and network programming
+├── 📁 c++/                         # Algorithms and OOP
+└── 📁 python/                      # Python by topic
+    ├── 📁 ai/                      # AI and APIs
+    ├── 📁 bots/                    # Telegram bots
+    ├── 📁 console_utilities/       # Small console programs
+    └── ...                        # Other topics
 
-solana-webwallet/
+📁 solana-webwallet/                # Solana wallet bot
 ```
 
 </details>
